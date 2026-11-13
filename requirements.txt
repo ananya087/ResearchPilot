@@ -1,0 +1,5 @@
+numpy
+ollama
+pypdf
+sentence-transformers
+streamlit
