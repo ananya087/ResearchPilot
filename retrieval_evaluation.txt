@@ -1,0 +1,1398 @@
+RESEARCHPILOT RETRIEVAL EVALUATION
+======================================================================
+
+======================================================================
+Question 1: What are the main contributions of this paper?
+
+SEMANTIC SEARCH — TOP 5
+
+1. Page 20 | Cosine similarity: 0.2545
+and Ph.D. de-
+grees in special class for the gifted young from
+the Department of Electronic Engineering and
+Information Science, University of Science and
+Technology of China (USTC), Hefei, China, in
+2003 and 2008, respectively. He is currently a
+professor with the Hefei University of Technology
+(HFUT), China. He has authored over 200 book
+chapters, journal, and conference papers in his
+research areas. His current research interests
+include multimedia content analysis, computer-
+vision, and pattern recognition. He was a recipient of the ACM SIGMM
+Rising Star Award in 2014. He is an Associate Editor of the IEEE TKDE,
+the IEEE TCSVT, and the IEEE TNNLS.
+Weijie Fu is pursuing his Ph.D. degree i
+
+2. Page 1 | Cosine similarity: 0.2399
+e the methods in
+each perspective into ﬁner categories according to targeted
+scenarios. We analyze their motivations and intrinsic strate-
+gies for accelerating the machine learning process. We then
+introduce the characteristics of representative achievements.
+In addition, we review the hybrid methods that jointly
+improve multiple perspectives for synergy effects.
+Thirdly, we analyze the limitations of the LML methods
+in each perspective and present the potential directions
+arXiv:2008.03911v1  [cs.LG]  10 Aug 2020
+
+3. Page 20 | Cosine similarity: 0.2344
+). His current research interest focuses on
+machine learning and data mining.
+Xiangnan He is currently a professor with the
+University of Science and Technology of China
+(USTC). He received his Ph.D. in Computer
+Science from National University of Singapore
+(NUS) in 2016, and did postdoctoral research
+in NUS until 2018. His research interests span
+information retrieval, data mining, and multi-
+media analytics. He has over 50 publications
+appeared in several top conferences such as
+SIGIR, WWW, and MM, and journals including
+TKDE, TOIS, and TMM. His work on recom-
+mender systems has received the Best Paper Award Honourable Men-
+tion in WWW 2018 and ACM SIGIR 2016. Moreover, he has served
+as th
+
+4. Page 18 | Cosine similarity: 0.2314
+ON,
+vol. 24, no. 4, pp. 2210–2222, 2016.
+[160] N. Qian, “On the momentum term in gradient descent learning
+algorithms,” Neural networks, vol. 12, no. 1, pp. 145–151, 1999.
+[161] A. Rahimi and B. Recht, “Random features for large-scale kernel
+machines,” in Proceedings of NeurIPS, 2008, pp. 1177–1184.
+[162] P . Rebentrost, M. Mohseni, and S. Lloyd, “Quantum support
+vector machine for big data classiﬁcation,” Physical review letters,
+vol. 113, no. 13, p. 130503, 2014.
+[163] B. Recht, C. Re, S. Wright, and F. Niu, “Hogwild: A lock-free
+approach to parallelizing stochastic gradient descent,” in Proceed-
+ings of NeurIPS, 2011, pp. 693–701.
+
+5. Page 16 | Cosine similarity: 0.2218
+, A. Courville, and Y. Bengio,
+“Variance reduction in sgd by distributed importance sampling,”
+arXiv preprint arXiv:1511.06481, 2015.
+[14] D. Alistarh, D. Grubic, J. Li, R. Tomioka, and M. Vojnovic,
+“Qsgd: Communication-efﬁcient sgd via gradient quantization
+and encoding,” in Proceedings of NeurIPS, 2017, pp. 1709–1720.
+[15] O. M. Aodha, N. D. F. Campbell, J. Kautz, and G. J. Brostow, “Hi-
+erarchical subquery evaluation for active learning on a graph,”
+in Proceedings of CVPR, 2014, pp. 564–571.
+[16] Y. Arjevani and O. Shamir, “Communication complexity of dis-
+tributed convex learning and optimization,” in Proceedings of
+NeurIPS, 2015, pp. 1756–1764.
+[17] Y. Baveye, E. Dellandr ´ea, C. Chamar
+
+SEMANTIC SEARCH + CROSSENCODER — TOP 5
+
+1. Page 20 | Reranker score: -9.3647
+). His current research interest focuses on
+machine learning and data mining.
+Xiangnan He is currently a professor with the
+University of Science and Technology of China
+(USTC). He received his Ph.D. in Computer
+Science from National University of Singapore
+(NUS) in 2016, and did postdoctoral research
+in NUS until 2018. His research interests span
+information retrieval, data mining, and multi-
+media analytics. He has over 50 publications
+appeared in several top conferences such as
+SIGIR, WWW, and MM, and journals including
+TKDE, TOIS, and TMM. His work on recom-
+mender systems has received the Best Paper Award Honourable Men-
+tion in WWW 2018 and ACM SIGIR 2016. Moreover, he has served
+as th
+
+2. Page 1 | Reranker score: -9.6110
+core of
+big data analysis for actionable insights. For example, self-
+driving cars such as Waymo and Tesla Autopilot apply
+convolutional networks in computer vision to perceive their
+surroundings with real-time images [115]; online media and
+E-commerce sites such as Netﬂix and Amazon build efﬁcient
+collaborative ﬁltering models from users’ histories to make
+product recommendations [18]. All in all, LML has been
+playing a vital and indispensable role in our daily lives.
+Given the increasing demand for learning from big data,
+a systematic survey on this area becomes highly scientiﬁc
+and practical. Although some surveys have been published
+in the area of big data analysis [12], [33], [54], [193
+
+3. Page 16 | Reranker score: -9.9682
+Bengio, “Practical recommendations for gradient-based train-
+ing of deep architectures,” in Neural networks: Tricks of the trade .
+Springer, 2012, pp. 437–478.
+[24] Y. Bengio, A. Courville, and P . Vincent, “Representation learning:
+A review and new perspectives,” IEEE TP AMI, vol. 35, no. 8, pp.
+1798–1828, 2013.
+[25] J. Bergstra, F. Bastien, O. Breuleux, P . Lamblin, R. Pascanu,
+O. Delalleau, G. Desjardins, D. Warde-Farley, I. Goodfellow,
+A. Bergeron et al., “Theano: Deep learning on gpus with python,”
+in Proceedings of NeurIPS, vol. 3. Citeseer, 2011, pp. 1–48.
+[26] J. Biamonte, P . Wittek, N. Pancotti, P . Rebentrost, N. Wiebe, and
+S. Lloyd, “Quantum machine learning,”Nature, vol. 549, no
+
+4. Page 20 | Reranker score: -10.0249
+and Ph.D. de-
+grees in special class for the gifted young from
+the Department of Electronic Engineering and
+Information Science, University of Science and
+Technology of China (USTC), Hefei, China, in
+2003 and 2008, respectively. He is currently a
+professor with the Hefei University of Technology
+(HFUT), China. He has authored over 200 book
+chapters, journal, and conference papers in his
+research areas. His current research interests
+include multimedia content analysis, computer-
+vision, and pattern recognition. He was a recipient of the ACM SIGMM
+Rising Star Award in 2014. He is an Associate Editor of the IEEE TKDE,
+the IEEE TCSVT, and the IEEE TNNLS.
+Weijie Fu is pursuing his Ph.D. degree i
+
+5. Page 12 | Reranker score: -10.2617
+artial enhancement enables the overall improvement.
+Motivation. In general, we can enhance machine learning
+efﬁciency by jointly using multiple strategies directly [40],
+[71], [88]. The most typical work is deep learning, which
+has been undergoing unprecedented development over the
+past decades [47], [54], [123]. The key reasons that facilitate
+
+======================================================================
+Question 2: What methods are used in large-scale machine learning?
+
+SEMANTIC SEARCH — TOP 5
+
+1. Page 1 | Cosine similarity: 0.6413
+print for the future developments of this area. We ﬁrst divide these
+LML methods according to the ways of improving the scalability: 1) model simpliﬁcation on computational complexities, 2) optimization
+approximation on computational efﬁciency, and 3) computation parallelism on computational capabilities. Then we categorize the
+methods in each perspective according to their targeted scenarios and introduce representative methods in line with intrinsic strategies.
+Lastly, we analyze their limitations and discuss potential directions as well as open issues that are promising to address in the future.
+Index Terms—large-scale machine learning, efﬁcient machine learning, big data analysis, efﬁcie
+
+2. Page 1 | Cosine similarity: 0.6311
+om data, eliminating the need for manually dis-
+covering and encoding the patterns. Nevertheless, many ef-
+fective machine learning methods face quadratic time com-
+plexities with respect to the number of training instances or
+model parameters [70]. With the rapidly increasing scale of
+data in recent years [207], these machine learning methods
+become overwhelmed and difﬁcult to serve for real-world
+applications. To exploit the gold mines of big data, Large-
+scale Machine Learning (LML) is therefore proposed. It aims
+to address the general machine learning tasks on available
+computing resources, with a particular focus on dealing
+with large-scale data. LML can handle the tasks with nearly
+lin
+
+3. Page 1 | Cosine similarity: 0.6131
+ACCEPTED BY IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING 1
+A Survey on Large-scale Machine Learning
+Meng Wang, Senior Member, IEEE, Weijie Fu, Xiangnan He, Shijie Hao, and Xindong Wu, Fellow, IEEE
+Abstract—Machine learning can provide deep insights into data, allowing machines to make high-quality predictions and having been
+widely used in real-world applications, such as text mining, visual classiﬁcation, and recommender systems. However, most sophisticated
+machine learning approaches suffer from huge time costs when operating on large-scale data. This issue calls for the need of Large-
+scale Machine Learning (LML), which aims to learn patterns from big data with comparable performan
+
+4. Page 16 | Cosine similarity: 0.5924
+irection method of multipliers,” Foundations and Trends R© in
+Machine learning, vol. 3, no. 1, pp. 1–122, 2011.
+[36] L. Breiman, “Random forests,” Machine learning, vol. 45, no. 1, pp.
+5–32, 2001.
+[37] A. Brock, J. Donahue, and K. Simonyan, “Large scale gan train-
+ing for high ﬁdelity natural image synthesis,” arXiv preprint
+arXiv:1809.11096, 2018.
+[38] R. H. Byrd, S. L. Hansen, J. Nocedal, and Y. Singer, “A stochastic
+quasi-newton method for large-scale optimization,”SIAM Journal
+on Optimization, vol. 26, no. 2, pp. 1008–1031, 2016.
+[39] Z. Cai, Z. J. Gao, S. Luo, L. L. Perez, Z. Vagena, and C. Jermaine,
+“A comparison of platforms for implementing and running very
+large scale machine learni
+
+5. Page 6 | Cosine similarity: 0.5859
+deep
+models are mathematically equivalent to kernelized ridge
+regressions that learn their own kernels from the data [170].
+However, they can only build kernels in ﬁnite-dimension
+spaces, and their representations are generally uninter-
+pretable, making predictions hard to be explained [20]. In
+contrast, tree-based models with hierarchical splitting are
+more interpretable. Besides, these models can be directly
+integrated into many other methods for acceleration, such
+as label trees with binary classiﬁers [22].
+3.2 Optimization Approximation
+Optimization approximation scales up machine learning
+from the perspective of computational efﬁciency. In each
+iteration, these methods only compute the 
+
+SEMANTIC SEARCH + CROSSENCODER — TOP 5
+
+1. Page 1 | Reranker score: 8.4786
+ACCEPTED BY IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING 1
+A Survey on Large-scale Machine Learning
+Meng Wang, Senior Member, IEEE, Weijie Fu, Xiangnan He, Shijie Hao, and Xindong Wu, Fellow, IEEE
+Abstract—Machine learning can provide deep insights into data, allowing machines to make high-quality predictions and having been
+widely used in real-world applications, such as text mining, visual classiﬁcation, and recommender systems. However, most sophisticated
+machine learning approaches suffer from huge time costs when operating on large-scale data. This issue calls for the need of Large-
+scale Machine Learning (LML), which aims to learn patterns from big data with comparable performan
+
+2. Page 1 | Reranker score: 7.9351
+om data, eliminating the need for manually dis-
+covering and encoding the patterns. Nevertheless, many ef-
+fective machine learning methods face quadratic time com-
+plexities with respect to the number of training instances or
+model parameters [70]. With the rapidly increasing scale of
+data in recent years [207], these machine learning methods
+become overwhelmed and difﬁcult to serve for real-world
+applications. To exploit the gold mines of big data, Large-
+scale Machine Learning (LML) is therefore proposed. It aims
+to address the general machine learning tasks on available
+computing resources, with a particular focus on dealing
+with large-scale data. LML can handle the tasks with nearly
+lin
+
+3. Page 3 | Reranker score: 6.9068
+ACCEPTED BY IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING 3
+Fig. 1. The framework of Sec.3, which shows the ways of scaling up machine learning to large-scale machine learning from three perspectives.
+TABLE 1
+A brief lookup table for LML methods based on Model Simpliﬁcation.
+Categories Strategies Representative Methods
+Kernel-based Models sampling-based approximation uniformly sampling [118], [214], incremental sampling [34], [73].projection-based approximation Gaussian [139], orthonormal transforms [215], ramdom features [134], [161].
+Graph-based Models label propagation on sparse graph approximate search [110], [227], [232], division and conquer [45], [197].optimization with anchor g
+
+4. Page 1 | Reranker score: 6.5851
+print for the future developments of this area. We ﬁrst divide these
+LML methods according to the ways of improving the scalability: 1) model simpliﬁcation on computational complexities, 2) optimization
+approximation on computational efﬁciency, and 3) computation parallelism on computational capabilities. Then we categorize the
+methods in each perspective according to their targeted scenarios and introduce representative methods in line with intrinsic strategies.
+Lastly, we analyze their limitations and discuss potential directions as well as open issues that are promising to address in the future.
+Index Terms—large-scale machine learning, efﬁcient machine learning, big data analysis, efﬁcie
+
+5. Page 2 | Reranker score: 6.5668
+omplexities of predictive models, 2) the compu-
+tational efﬁciency of optimization algorithms, and 3) the
+computational capabilities of processing systems.
+2.2 Brief of Large-scale Machine Learning
+Now we present a brief of LML based on the above analysis.
+1) Reduce the computational complexity based on model
+simpliﬁcation. Machine learning models can be optimized
+based on matrix operations, which generally take cubic com-
+putational complexities for square matrices. Besides, most
+non-linear methods require extra quadratic complexities for
+estimating the similarity between pairs of instances to for-
+mulate their models. If these models are simpliﬁed by being
+constructed and optimized with sm
+
+======================================================================
+Question 3: What are the key challenges of large-scale machine learning?
+
+SEMANTIC SEARCH — TOP 5
+
+1. Page 15 | Cosine similarity: 0.6335
+ACCEPTED BY IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING 15
+distributions and speciﬁc optimization algorithms, which
+may be achieved with the assistance of heuristical argu-
+ments from statistical physics [6].
+Other related complexities. The measures of many other
+complexities also need to be studied. For example, over-
+parameterized networks can be well trained with a much
+smaller set of instances than the one estimated based on the
+current sample complexity [184]. Besides, more instances are
+required for adversarial training to build robustness [173]. In
+addition, the complexity of communication and the number
+of gates in a circuit can be used to estimate the practical
+limits on wha
+
+2. Page 1 | Cosine similarity: 0.6287
+print for the future developments of this area. We ﬁrst divide these
+LML methods according to the ways of improving the scalability: 1) model simpliﬁcation on computational complexities, 2) optimization
+approximation on computational efﬁciency, and 3) computation parallelism on computational capabilities. Then we categorize the
+methods in each perspective according to their targeted scenarios and introduce representative methods in line with intrinsic strategies.
+Lastly, we analyze their limitations and discuss potential directions as well as open issues that are promising to address in the future.
+Index Terms—large-scale machine learning, efﬁcient machine learning, big data analysis, efﬁcie
+
+3. Page 1 | Cosine similarity: 0.6200
+om data, eliminating the need for manually dis-
+covering and encoding the patterns. Nevertheless, many ef-
+fective machine learning methods face quadratic time com-
+plexities with respect to the number of training instances or
+model parameters [70]. With the rapidly increasing scale of
+data in recent years [207], these machine learning methods
+become overwhelmed and difﬁcult to serve for real-world
+applications. To exploit the gold mines of big data, Large-
+scale Machine Learning (LML) is therefore proposed. It aims
+to address the general machine learning tasks on available
+computing resources, with a particular focus on dealing
+with large-scale data. LML can handle the tasks with nearly
+lin
+
+4. Page 1 | Cosine similarity: 0.6030
+ACCEPTED BY IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING 1
+A Survey on Large-scale Machine Learning
+Meng Wang, Senior Member, IEEE, Weijie Fu, Xiangnan He, Shijie Hao, and Xindong Wu, Fellow, IEEE
+Abstract—Machine learning can provide deep insights into data, allowing machines to make high-quality predictions and having been
+widely used in real-world applications, such as text mining, visual classiﬁcation, and recommender systems. However, most sophisticated
+machine learning approaches suffer from huge time costs when operating on large-scale data. This issue calls for the need of Large-
+scale Machine Learning (LML), which aims to learn patterns from big data with comparable performan
+
+5. Page 16 | Cosine similarity: 0.5565
+Lazaric, and M. Valko, “Improved
+large-scale graph learning through ridge spectral sparsiﬁcation,”
+in Proceedings of ICML, 2018.
+[41] K.-W. Chang, C.-J. Hsieh, and C.-J. Lin, “Coordinate descent
+method for large-scale l2-loss linear support vector machines,”
+Journal of Machine Learning Research, vol. 9, no. Jul, pp. 1369–1398,
+2008.
+[42] B. Chen, T. Medini, and A. Shrivastava, “Slide: In defense of
+smart algorithms over hardware acceleration for large-scale deep
+learning systems,” arXiv preprint arXiv:1903.03129, 2019.
+[43] C. Chen, D. Carlson, Z. Gan, C. Li, and L. Carin, “Bridging the
+gap between stochastic gradient mcmc and stochastic optimiza-
+tion,” in Artiﬁcial Intelligence and Statist
+
+SEMANTIC SEARCH + CROSSENCODER — TOP 5
+
+1. Page 1 | Reranker score: 3.8834
+ACCEPTED BY IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING 1
+A Survey on Large-scale Machine Learning
+Meng Wang, Senior Member, IEEE, Weijie Fu, Xiangnan He, Shijie Hao, and Xindong Wu, Fellow, IEEE
+Abstract—Machine learning can provide deep insights into data, allowing machines to make high-quality predictions and having been
+widely used in real-world applications, such as text mining, visual classiﬁcation, and recommender systems. However, most sophisticated
+machine learning approaches suffer from huge time costs when operating on large-scale data. This issue calls for the need of Large-
+scale Machine Learning (LML), which aims to learn patterns from big data with comparable performan
+
+2. Page 1 | Reranker score: 3.3730
+om data, eliminating the need for manually dis-
+covering and encoding the patterns. Nevertheless, many ef-
+fective machine learning methods face quadratic time com-
+plexities with respect to the number of training instances or
+model parameters [70]. With the rapidly increasing scale of
+data in recent years [207], these machine learning methods
+become overwhelmed and difﬁcult to serve for real-world
+applications. To exploit the gold mines of big data, Large-
+scale Machine Learning (LML) is therefore proposed. It aims
+to address the general machine learning tasks on available
+computing resources, with a particular focus on dealing
+with large-scale data. LML can handle the tasks with nearly
+lin
+
+3. Page 2 | Reranker score: 1.4223
+omplexities of predictive models, 2) the compu-
+tational efﬁciency of optimization algorithms, and 3) the
+computational capabilities of processing systems.
+2.2 Brief of Large-scale Machine Learning
+Now we present a brief of LML based on the above analysis.
+1) Reduce the computational complexity based on model
+simpliﬁcation. Machine learning models can be optimized
+based on matrix operations, which generally take cubic com-
+putational complexities for square matrices. Besides, most
+non-linear methods require extra quadratic complexities for
+estimating the similarity between pairs of instances to for-
+mulate their models. If these models are simpliﬁed by being
+constructed and optimized with sm
+
+4. Page 16 | Reranker score: -0.0858
+Lin, “Big data deep learning: challenges and
+perspectives,” IEEE Access, vol. 2, pp. 514–525, 2014.
+[55] Y. Cheng, D. Wang, P . Zhou, and T. Zhang, “A survey of model
+compression and acceleration for deep neural networks,” arXiv
+preprint arXiv:1710.09282, 2017.
+[56] W.-L. Chiang, M.-C. Lee, and C.-J. Lin, “Parallel dual coordinate
+descent method for large-scale linear classiﬁcation in multi-core
+environments,” in Proceedings of SIGKDD, 2016, pp. 1485–1494.
+[57] S. Chib and E. Greenberg, “Understanding the metropolis-
+hastings algorithm,” The american statistician , vol. 49, no. 4, pp.
+327–335, 1995.
+[58] W.-S. Chin, Y. Zhuang, Y.-C. Juan, and C.-J. Lin, “A fast parallel
+stochastic gradient m
+
+5. Page 2 | Reranker score: -0.1008
+t upon parallel processing systems, we can
+break up these intensive computations and accomplish them
+on multiple computing devices with a shorter runtime.
+3 R EVIEW ON LARGE -SCALE MACHINE LEARNING
+In this section, we review LML in detail. Speciﬁcally, we
+present the methods in the above three perspectives in
+Sec.3.1-Sec.3.3, and discuss their collaboration in Sec.3.4. For
+each part, we categorize the related methods according to
+targeted scenarios and introduce the methods based on their
+intrinsic strategies. We also provide experimental evidence
+to demonstrate the effectiveness of these strategies and sum-
+marize their pros and cons. For convenience, Fig.1 provides
+a coarse-to-ﬁne overview
+
+======================================================================
+Question 4: What datasets are discussed in the paper?
+
+SEMANTIC SEARCH — TOP 5
+
+1. Page 1 | Cosine similarity: 0.3663
+core of
+big data analysis for actionable insights. For example, self-
+driving cars such as Waymo and Tesla Autopilot apply
+convolutional networks in computer vision to perceive their
+surroundings with real-time images [115]; online media and
+E-commerce sites such as Netﬂix and Amazon build efﬁcient
+collaborative ﬁltering models from users’ histories to make
+product recommendations [18]. All in all, LML has been
+playing a vital and indispensable role in our daily lives.
+Given the increasing demand for learning from big data,
+a systematic survey on this area becomes highly scientiﬁc
+and practical. Although some surveys have been published
+in the area of big data analysis [12], [33], [54], [193
+
+2. Page 3 | Cosine similarity: 0.3305
+ion on channels [97], [117], [181], [189], on spatial ﬁelds [182], [190], [218].activation reformulation at hidden layers [44], [128], [137], [149], at the output layer [143], [144].
+Tree-based Models relaxation with instance reduction random sampling [76], sparse-based [52], importance-based [112].relaxation with feature simpliﬁcation random sampling [36], histogram-based [21], [52], exclusiveness-based [112].
+3.1 Model Simpliﬁcation
+Model simpliﬁcation methods improve machine learning ef-
+ﬁciency from the perspective of computational complexities.
+To reformulate predictive models and lower computational
+complexities, researchers introduce reliable domain knowl-
+edge for a smallEapp, such a
+
+3. Page 14 | Cosine similarity: 0.3247
+ACCEPTED BY IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING 14
+we may further explore the distributions and structures of
+instances to enhance the scalability of predictive models.
+Explore distributions of data. The low-rank approximation
+for kernels assumes that mapped instances in RKHS nearly
+lie on a manifold of a much lower dimension, and their
+inner products can be estimated on the low-dimension
+space. Graph-based methods are also scaled up based on
+the assumption that nearby points are more likely to share
+labels. Thus, to make use of large-scale unstructured data,
+the underlying global and local data distributions must be
+considered [82]. Based on this motivation, HSE and AER
+buil
+
+4. Page 19 | Cosine similarity: 0.3246
+V . Vasilakos, “Big data
+analytics: a survey,” Journal of Big data, vol. 2, no. 1, p. 21, 2015.
+[194] I. W. Tsang, A. Kocsor, and J. T. Kwok, “Simpler core vector
+machines with enclosing balls,” in Proceedings of ICML, 2007, pp.
+911–918.
+[195] V . K. Vavilapalli, A. C. Murthy, C. Douglas, S. Agarwal, M. Konar,
+R. Evans, T. Graves, J. Lowe, H. Shah, S. Seth et al. , “Apache
+hadoop yarn: yet another resource negotiator,” in Proceedings of
+SOCC, 2013, p. 5.
+[196] J. Von Neumann, The computer and the brain . Yale University
+Press, 2012.
+[197] J. Wang, J. Wang, G. Zeng, Z. Tu, R. Gan, and S. Li, “Scalable
+k-nn graph construction for visual descriptors,” in Proceedings of
+CVPR, 2012, pp. 1106–1113
+
+5. Page 7 | Cosine similarity: 0.3231
+equently
+occurring dimensions and larger rates for the ones asso-
+ciated with infrequent dimensions [69]. Besides, Adadelta
+
+SEMANTIC SEARCH + CROSSENCODER — TOP 5
+
+1. Page 2 | Reranker score: -2.2476
+ACCEPTED BY IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING 2
+based on their extensions. Besides, we discuss some open
+issues in related areas for the future development of LML.
+The paper is organized as follows. We ﬁrst present a
+general framework of machine learning in Sec.2, followed
+by a high-level discussion on its effectiveness and efﬁciency.
+In Sec.3, we comprehensively review state-of-the-art LML
+methods and provide in-depth insights into their beneﬁts
+and limitations. Lastly, we discuss the future directions to
+address the limitations and other promising open issues in
+Sec.4, before concluding the paper in Sec.5.
+2 F ROM EFFECTIVENESS TO EFFICIENCY
+In this section, we present th
+
+2. Page 15 | Reranker score: -4.9092
+cial role in LML, as the
+patterns for making decisions are learned from data with-
+out being explicitly programmed. Therefore, our machine
+learning community is in great need of large-scale instance-
+level datasets, and efﬁcient methods for generating such
+data either in a supervised or unsupervised manner. To this
+end, we highlight the following directions.
+Annotation tools. Annotation tools aim at building large-
+scale annotated datasets by collecting contributions from a
+lot of people, such as LabelMe in computer vision [192].
+To reduce the costs of obtaining high-quality labels and
+simplify the annotation procedure, it is essential to ease
+the modes of annotation and interaction for orac
+
+3. Page 15 | Reranker score: -5.6623
+ACCEPTED BY IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING 15
+distributions and speciﬁc optimization algorithms, which
+may be achieved with the assistance of heuristical argu-
+ments from statistical physics [6].
+Other related complexities. The measures of many other
+complexities also need to be studied. For example, over-
+parameterized networks can be well trained with a much
+smaller set of instances than the one estimated based on the
+current sample complexity [184]. Besides, more instances are
+required for adversarial training to build robustness [173]. In
+addition, the complexity of communication and the number
+of gates in a circuit can be used to estimate the practical
+limits on wha
+
+4. Page 1 | Reranker score: -6.0309
+ACCEPTED BY IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING 1
+A Survey on Large-scale Machine Learning
+Meng Wang, Senior Member, IEEE, Weijie Fu, Xiangnan He, Shijie Hao, and Xindong Wu, Fellow, IEEE
+Abstract—Machine learning can provide deep insights into data, allowing machines to make high-quality predictions and having been
+widely used in real-world applications, such as text mining, visual classiﬁcation, and recommender systems. However, most sophisticated
+machine learning approaches suffer from huge time costs when operating on large-scale data. This issue calls for the need of Large-
+scale Machine Learning (LML), which aims to learn patterns from big data with comparable performan
+
+5. Page 15 | Reranker score: -6.6419
+ction
+With the development of LML, increasing importance has
+been attached to privacy protection. Speciﬁcally, when per-
+sonal and sensitive data are analyzed in the cloud or other
+distributed environments [8], it is necessary to ensure that
+the analysis will not violate the privacy of individuals. Re-
+cently, federate learning provides an alternative by bringing
+codes to edge devices and updating the global model with
+secure aggregation [30], [31].
+5 C ONCLUSIONS
+Large-scale machine learning (LML) has signiﬁcantly facili-
+tated the data analysis in a mass scale over the past decades.
+However, despite these advances, the current LML requires
+further improvements to handle rapidly increasing 
+
+======================================================================
+Question 5: What evaluation metrics are mentioned?
+
+SEMANTIC SEARCH — TOP 5
+
+1. Page 7 | Cosine similarity: 0.4022
+equently
+occurring dimensions and larger rates for the ones asso-
+ciated with infrequent dimensions [69]. Besides, Adadelta
+
+2. Page 1 | Cosine similarity: 0.3154
+e the methods in
+each perspective into ﬁner categories according to targeted
+scenarios. We analyze their motivations and intrinsic strate-
+gies for accelerating the machine learning process. We then
+introduce the characteristics of representative achievements.
+In addition, we review the hybrid methods that jointly
+improve multiple perspectives for synergy effects.
+Thirdly, we analyze the limitations of the LML methods
+in each perspective and present the potential directions
+arXiv:2008.03911v1  [cs.LG]  10 Aug 2020
+
+3. Page 2 | Cosine similarity: 0.2824
+ACCEPTED BY IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING 2
+based on their extensions. Besides, we discuss some open
+issues in related areas for the future development of LML.
+The paper is organized as follows. We ﬁrst present a
+general framework of machine learning in Sec.2, followed
+by a high-level discussion on its effectiveness and efﬁciency.
+In Sec.3, we comprehensively review state-of-the-art LML
+methods and provide in-depth insights into their beneﬁts
+and limitations. Lastly, we discuss the future directions to
+address the limitations and other promising open issues in
+Sec.4, before concluding the paper in Sec.5.
+2 F ROM EFFECTIVENESS TO EFFICIENCY
+In this section, we present th
+
+4. Page 20 | Cosine similarity: 0.2709
+and Ph.D. de-
+grees in special class for the gifted young from
+the Department of Electronic Engineering and
+Information Science, University of Science and
+Technology of China (USTC), Hefei, China, in
+2003 and 2008, respectively. He is currently a
+professor with the Hefei University of Technology
+(HFUT), China. He has authored over 200 book
+chapters, journal, and conference papers in his
+research areas. His current research interests
+include multimedia content analysis, computer-
+vision, and pattern recognition. He was a recipient of the ACM SIGMM
+Rising Star Award in 2014. He is an Associate Editor of the IEEE TKDE,
+the IEEE TCSVT, and the IEEE TNNLS.
+Weijie Fu is pursuing his Ph.D. degree i
+
+5. Page 20 | Cosine similarity: 0.2647
+). His current research interest focuses on
+machine learning and data mining.
+Xiangnan He is currently a professor with the
+University of Science and Technology of China
+(USTC). He received his Ph.D. in Computer
+Science from National University of Singapore
+(NUS) in 2016, and did postdoctoral research
+in NUS until 2018. His research interests span
+information retrieval, data mining, and multi-
+media analytics. He has over 50 publications
+appeared in several top conferences such as
+SIGIR, WWW, and MM, and journals including
+TKDE, TOIS, and TMM. His work on recom-
+mender systems has received the Best Paper Award Honourable Men-
+tion in WWW 2018 and ACM SIGIR 2016. Moreover, he has served
+as th
+
+SEMANTIC SEARCH + CROSSENCODER — TOP 5
+
+1. Page 8 | Reranker score: -8.0155
+em, which is extremely useful when the
+proximal operators can be evaluated efﬁciently [35]. Of
+note, similar to standard iterative optimization, common
+heuristics can be used for speedup, such as caching variable-
+dependent eigendecomposition [35] and pre-computation of
+non-variable quantities [178].
+
+2. Page 16 | Reranker score: -8.1563
+, A. Courville, and Y. Bengio,
+“Variance reduction in sgd by distributed importance sampling,”
+arXiv preprint arXiv:1511.06481, 2015.
+[14] D. Alistarh, D. Grubic, J. Li, R. Tomioka, and M. Vojnovic,
+“Qsgd: Communication-efﬁcient sgd via gradient quantization
+and encoding,” in Proceedings of NeurIPS, 2017, pp. 1709–1720.
+[15] O. M. Aodha, N. D. F. Campbell, J. Kautz, and G. J. Brostow, “Hi-
+erarchical subquery evaluation for active learning on a graph,”
+in Proceedings of CVPR, 2014, pp. 564–571.
+[16] Y. Arjevani and O. Shamir, “Communication complexity of dis-
+tributed convex learning and optimization,” in Proceedings of
+NeurIPS, 2015, pp. 1756–1764.
+[17] Y. Baveye, E. Dellandr ´ea, C. Chamar
+
+3. Page 14 | Reranker score: -9.8672
+onsequence, any localized enhancement can be achieved by
+contributors, improving the overall efﬁciency. In addition, to
+construct a vibrant and lively community, it is necessary to
+provide easy-to-use interfaces with different programming
+languages to beneﬁt more researchers [145], as well as the
+simple postprocessing for productization.
+4.2 Open Issues
+4.2.1 Tighter Bounds of Complexities
+Various complexities during the procedure of data analysis
+can be used to evaluate required computational resources in
+real-world tasks. Below we discuss some important ones.
+Bounds of computational complexities. The computational
+complexity determines the numbers of computing devices
+and the spaces of mem
+
+4. Page 1 | Reranker score: -9.8944
+core of
+big data analysis for actionable insights. For example, self-
+driving cars such as Waymo and Tesla Autopilot apply
+convolutional networks in computer vision to perceive their
+surroundings with real-time images [115]; online media and
+E-commerce sites such as Netﬂix and Amazon build efﬁcient
+collaborative ﬁltering models from users’ histories to make
+product recommendations [18]. All in all, LML has been
+playing a vital and indispensable role in our daily lives.
+Given the increasing demand for learning from big data,
+a systematic survey on this area becomes highly scientiﬁc
+and practical. Although some surveys have been published
+in the area of big data analysis [12], [33], [54], [193
+
+5. Page 2 | Reranker score: -9.9087
+) be the optimal
+function that may not belong to the function family F, and
+f∗F =argminf∈FQ(f ) be the optimal solution inF. Suppose
+fn=argminf∈FQ(f )n is the optimal solution that minimizes
+the empirical riskQ(f )n, and ˜fn refers to its approximation
+obtained by iterative optimization.
+LetT (F,n,ρ ) be the computational time for an expected
+tolerance ρ with Q( ˜fn)n−Q(fn)n<ρ. Based on the above
+deﬁnitions, the excess error E obtained within an allotted
+time costTmax can be decomposed into three terms [32]:
+argminF,n,ρEapp +Eest +Eopt, s.t.T (F,n,ρ )≤Tmax (1)
+whereEapp=E[Q(f∗F )−Q(f∗)] denotes the approximation
+error, measuring how closely the functions in F can ap-
+proximate the optimal so
+
+======================================================================
+Question 6: What are the limitations of the approaches discussed?
+
+SEMANTIC SEARCH — TOP 5
+
+1. Page 1 | Cosine similarity: 0.3403
+e the methods in
+each perspective into ﬁner categories according to targeted
+scenarios. We analyze their motivations and intrinsic strate-
+gies for accelerating the machine learning process. We then
+introduce the characteristics of representative achievements.
+In addition, we review the hybrid methods that jointly
+improve multiple perspectives for synergy effects.
+Thirdly, we analyze the limitations of the LML methods
+in each perspective and present the potential directions
+arXiv:2008.03911v1  [cs.LG]  10 Aug 2020
+
+2. Page 12 | Cosine similarity: 0.2922
+artial enhancement enables the overall improvement.
+Motivation. In general, we can enhance machine learning
+efﬁciency by jointly using multiple strategies directly [40],
+[71], [88]. The most typical work is deep learning, which
+has been undergoing unprecedented development over the
+past decades [47], [54], [123]. The key reasons that facilitate
+
+3. Page 9 | Cosine similarity: 0.2912
+[43].
+Meanwhile, a signiﬁcant part of the above LML methods
+focuses on handling convex problems, while only a few
+methods can address nonconvex problems. Besides, most
+
+4. Page 12 | Cosine similarity: 0.2780
+of datasets and need further studies.
+For example, for training SVMs, the efﬁciency of GPUs
+only became higher than CPUs when the sizes of datasets
+increased to some degree [127]. Besides, owing to the over-
+head, the return of distributed systems becomes lower with
+the increasing number of processors, and we have to control
+the return on investment regardless of abstractions. For ex-
+ample, although larger CNNs was supposed to beneﬁt more
+with multiple machines, a model with 1.7 billion parameters
+only had 12× speedup using 81 machines [62].
+3.4 Hybrid Collaboration
+The methods in the above sections scale up LML from
+the perspective of computational complexities, computa-
+tional efﬁciency, 
+
+5. Page 13 | Cosine similarity: 0.2482
+ra-
+dient is just a zero-order approximation of the correct ver-
+sion, DCASGD leverages the Taylor expansion of gradient
+functions and the approximation of the Hessian matrix of
+the loss function to compensate for delay [236]. On the other
+hand, delayed gradients can also be utilized to improve
+the convergence, which in turn reduces the communication.
+For example, ECQSGD and DoubleSqueeze accumulate all
+the previous quantization errors rather than only the last
+one for error feedback [191], [205]. Besides, [140] introduces
+the delayed gradients to chooses adaptive learning rates in
+parallel settings.
+Discussion based on experiments. Now we give a brief
+discussion on the methods of hybrid col
+
+SEMANTIC SEARCH + CROSSENCODER — TOP 5
+
+1. Page 1 | Reranker score: -2.8984
+e the methods in
+each perspective into ﬁner categories according to targeted
+scenarios. We analyze their motivations and intrinsic strate-
+gies for accelerating the machine learning process. We then
+introduce the characteristics of representative achievements.
+In addition, we review the hybrid methods that jointly
+improve multiple perspectives for synergy effects.
+Thirdly, we analyze the limitations of the LML methods
+in each perspective and present the potential directions
+arXiv:2008.03911v1  [cs.LG]  10 Aug 2020
+
+2. Page 1 | Reranker score: -4.2697
+print for the future developments of this area. We ﬁrst divide these
+LML methods according to the ways of improving the scalability: 1) model simpliﬁcation on computational complexities, 2) optimization
+approximation on computational efﬁciency, and 3) computation parallelism on computational capabilities. Then we categorize the
+methods in each perspective according to their targeted scenarios and introduce representative methods in line with intrinsic strategies.
+Lastly, we analyze their limitations and discuss potential directions as well as open issues that are promising to address in the future.
+Index Terms—large-scale machine learning, efﬁcient machine learning, big data analysis, efﬁcie
+
+3. Page 1 | Reranker score: -9.0946
+one perspective of LML and
+overlook the complementarity. It limits their values for un-
+• Meng Wang, Weijie Fu, Shijie Hao and Xindong Wu are with the
+Key Laboratory of Knowledge Engineering with Big Data (Hefei Uni-
+versity of Technology), Ministry of Education, and the School of Com-
+puter Science and Information Engineering, Hefei University of Tech-
+nology, Hefei, Anhui, 230601, China. E-mail: {eric.mengwang, fwj.edu,
+hfut.hsj}@gmail.com and xwu@hfut.edu.cn.
+• Xiangnan He is with the University of Science and Technology of China,
+Hefei, Anhui, 230031, China. E-mail: xiangnanhe@gmail.com.
+derstanding this area and promoting future developments.
+For example, [12] focuses on predictive mode
+
+4. Page 13 | Reranker score: -9.1377
+ra-
+dient is just a zero-order approximation of the correct ver-
+sion, DCASGD leverages the Taylor expansion of gradient
+functions and the approximation of the Hessian matrix of
+the loss function to compensate for delay [236]. On the other
+hand, delayed gradients can also be utilized to improve
+the convergence, which in turn reduces the communication.
+For example, ECQSGD and DoubleSqueeze accumulate all
+the previous quantization errors rather than only the last
+one for error feedback [191], [205]. Besides, [140] introduces
+the delayed gradients to chooses adaptive learning rates in
+parallel settings.
+Discussion based on experiments. Now we give a brief
+discussion on the methods of hybrid col
+
+5. Page 9 | Reranker score: -9.2380
+[43].
+Meanwhile, a signiﬁcant part of the above LML methods
+focuses on handling convex problems, while only a few
+methods can address nonconvex problems. Besides, most
+
+======================================================================
+Question 7: What role does distributed computing play?
+
+SEMANTIC SEARCH — TOP 5
+
+1. Page 11 | Cosine similarity: 0.4769
+on tree-based [52], butterﬂy-based [3], [112], ring-based [2], [4], [102], [177], hybrid [87].
+Fig. 4. The toy examples of distributed processing systems. (a) the structure of a mapreduce system [63], (b) the structure of graph-parallel systems
+[138], (c) a sketch of parameter-server-based cluster [126], and (d) a step of data communication of the ring-based allreduce abstraction [177].
+such as data communication across the nodes. These tedious
+works may lead to low resource utilization.
+Below we review typical distributed systems to simplify
+the developments of parallelism [39]. We present the intro-
+duction according to their top-level topology conﬁgurations.
+MapReduce abstraction. The Map
+
+2. Page 10 | Cosine similarity: 0.4642
+cceptable time costs. For example, GraphChi used a
+mac mini and successfully solved large Pagerank problems
+reported by distributed systems [119]. For the same number
+of iterations, GridGraph only required fewer than 50% time
+costs of others [238]. Besides, with the support of CPU
+memory, vDNN could optimize a deep network with the
+memory requirement of 67 GB based on a 12GB GPU [165].
+3.3.2 For Multi-machine Clusters
+With the explosion of data size, processing systems based
+on distributed clusters have attracted increasing attention.
+These systems utilize local area networks to integrate a set
+of machines, where each runs its own tasks.
+Motivation. Distributed processing systems introduce p
+
+3. Page 14 | Cosine similarity: 0.4368
+s
+based on multiple computing devices. Beneﬁt from existing
+systems, we can take advantage of ﬂexible programming
+interfaces and low data communication for parallel data
+processing. However, with the fast upgrading of hardware,
+software, and predictive models, the following issues re-
+cently attract much attention.
+Flexible hardware abstractions. Highly-efﬁcient parallel
+computations require fast data communication between dif-
+ferent nodes. Although allreduce is able to minimize the
+communication overhead for most methods, it supposes
+that the memory and the computational ability of different
+nodes are at the same level. Otherwise, the utilization of re-
+sources will be limited by the weake
+
+4. Page 10 | Cosine similarity: 0.4280
+ACCEPTED BY IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING 10
+methods solve target problems directly. Instead, one may
+seek the transformed forms of their problems and develop
+more appropriate algorithms by referring related work in
+other domains. Details will be discussed in Sec.4.1.2.
+3.3 Computation Parallelism
+Computation parallelism reduces practical time costs from
+the perspective of computational capabilities. The motiva-
+tion is, mutually-independent subtasks can be processed
+simultaneously over multiple computing devices. For this
+purpose, many parallel processing systems have been devel-
+oped. On the one hand, these systems increase the number
+of computations per time unit bas
+
+5. Page 12 | Cosine similarity: 0.4221
+ACCEPTED BY IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING 12
+manages the data synchronization within a single machine,
+and the other level of servers manages intermachine syn-
+chronization. Moreover, the naive distributed Tensorﬂow
+introduces dataﬂow with the mutable state to mimic the
+functionality of a parameter server, which provides ad-
+ditional ﬂexibility on optimization algorithms and consis-
+tency schemes [5]. Besides, to handle GBDT with high
+dimensions, DimBoost transforms each local histogram to a
+low-precision histogram before sending it to the parameter
+server [104]. Once these local histograms are merged on the
+servers, a task scheduler assigns active tree nodes among
+all 
+
+SEMANTIC SEARCH + CROSSENCODER — TOP 5
+
+1. Page 12 | Reranker score: -2.1241
+ACCEPTED BY IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING 12
+manages the data synchronization within a single machine,
+and the other level of servers manages intermachine syn-
+chronization. Moreover, the naive distributed Tensorﬂow
+introduces dataﬂow with the mutable state to mimic the
+functionality of a parameter server, which provides ad-
+ditional ﬂexibility on optimization algorithms and consis-
+tency schemes [5]. Besides, to handle GBDT with high
+dimensions, DimBoost transforms each local histogram to a
+low-precision histogram before sending it to the parameter
+server [104]. Once these local histograms are merged on the
+servers, a task scheduler assigns active tree nodes among
+all 
+
+2. Page 10 | Reranker score: -2.3313
+cceptable time costs. For example, GraphChi used a
+mac mini and successfully solved large Pagerank problems
+reported by distributed systems [119]. For the same number
+of iterations, GridGraph only required fewer than 50% time
+costs of others [238]. Besides, with the support of CPU
+memory, vDNN could optimize a deep network with the
+memory requirement of 67 GB based on a 12GB GPU [165].
+3.3.2 For Multi-machine Clusters
+With the explosion of data size, processing systems based
+on distributed clusters have attracted increasing attention.
+These systems utilize local area networks to integrate a set
+of machines, where each runs its own tasks.
+Motivation. Distributed processing systems introduce p
+
+3. Page 14 | Reranker score: -2.9713
+s
+based on multiple computing devices. Beneﬁt from existing
+systems, we can take advantage of ﬂexible programming
+interfaces and low data communication for parallel data
+processing. However, with the fast upgrading of hardware,
+software, and predictive models, the following issues re-
+cently attract much attention.
+Flexible hardware abstractions. Highly-efﬁcient parallel
+computations require fast data communication between dif-
+ferent nodes. Although allreduce is able to minimize the
+communication overhead for most methods, it supposes
+that the memory and the computational ability of different
+nodes are at the same level. Otherwise, the utilization of re-
+sources will be limited by the weake
+
+4. Page 12 | Reranker score: -3.1515
+of datasets and need further studies.
+For example, for training SVMs, the efﬁciency of GPUs
+only became higher than CPUs when the sizes of datasets
+increased to some degree [127]. Besides, owing to the over-
+head, the return of distributed systems becomes lower with
+the increasing number of processors, and we have to control
+the return on investment regardless of abstractions. For ex-
+ample, although larger CNNs was supposed to beneﬁt more
+with multiple machines, a model with 1.7 billion parameters
+only had 12× speedup using 81 machines [62].
+3.4 Hybrid Collaboration
+The methods in the above sections scale up LML from
+the perspective of computational complexities, computa-
+tional efﬁciency, 
+
+5. Page 11 | Reranker score: -3.6972
+of tasks in parallel with its locality-
+distributed data. As we can see from Fig.4(a), MapReduce
+systems reformulate complex models into a series of simple
+Map and Reduce subtasks. Speciﬁcally, Map transforms its
+local data into a set of intermediate key/value pairs, and
+Reduce merges all intermediate values associated with the
+same intermediate key. The systems take care of the details
+of data partitioning, execution scheduling, and communi-
+cation managing. As a result, the methods that meet this
+abstraction can take advantage of locality-distributed data
+and be executed on clusters smoothly.
+Hadoop MapReduce is the ﬁrst open-source implemen-
+tation, which introduces HDFS ﬁles to store the
+
+======================================================================
+Question 8: How does the paper discuss scalability?
+
+SEMANTIC SEARCH — TOP 5
+
+1. Page 7 | Cosine similarity: 0.4194
+equently
+occurring dimensions and larger rates for the ones asso-
+ciated with infrequent dimensions [69]. Besides, Adadelta
+
+2. Page 13 | Cosine similarity: 0.3468
+cores where each updates vari-
+ables in a round-robin fashion. Its delay reduces the cost of
+reading parameters of the latest models. [7] introduces tree-
+allreduce in distributed settings, where each parent averages
+the gradients of the children nodes from the previous round
+with its own gradient, and then passes the result back up the
+tree. In addition, CoCoA and Hydra use workers to perform
+some steps of optimization with their local instances and
+variables in each iteration [101], [166], respectively. EASGD
+introduces an elastic force between central and local models
+for more exploration to avoid many local optima [234].
+Moreover, [240] proposes to solve subproblems exactly on
+each machi
+
+3. Page 15 | Cosine similarity: 0.3384
+ACCEPTED BY IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING 15
+distributions and speciﬁc optimization algorithms, which
+may be achieved with the assistance of heuristical argu-
+ments from statistical physics [6].
+Other related complexities. The measures of many other
+complexities also need to be studied. For example, over-
+parameterized networks can be well trained with a much
+smaller set of instances than the one estimated based on the
+current sample complexity [184]. Besides, more instances are
+required for adversarial training to build robustness [173]. In
+addition, the complexity of communication and the number
+of gates in a circuit can be used to estimate the practical
+limits on wha
+
+4. Page 10 | Cosine similarity: 0.3346
+cceptable time costs. For example, GraphChi used a
+mac mini and successfully solved large Pagerank problems
+reported by distributed systems [119]. For the same number
+of iterations, GridGraph only required fewer than 50% time
+costs of others [238]. Besides, with the support of CPU
+memory, vDNN could optimize a deep network with the
+memory requirement of 67 GB based on a 12GB GPU [165].
+3.3.2 For Multi-machine Clusters
+With the explosion of data size, processing systems based
+on distributed clusters have attracted increasing attention.
+These systems utilize local area networks to integrate a set
+of machines, where each runs its own tasks.
+Motivation. Distributed processing systems introduce p
+
+5. Page 16 | Cosine similarity: 0.3323
+t: Do we really need multiplications in deep learning?”
+arXiv preprint arXiv:1912.13200, 2019.
+[45] J. Chen, H. R. Fang, and Y. Saad, “Fast approximate k nn graph
+construction for high dimensional data via recursive lanczos
+bisection,” JMLR, vol. 10, no. 5, pp. 1989–2012, 2009.
+[46] L. Chen, J. Lingys, K. Chen, and F. Liu, “Auto: scaling deep
+reinforcement learning for datacenter-scale automatic trafﬁc op-
+timization,” in Proceedings of SIGCOMM, 2018, pp. 191–205.
+[47] M. Chen, S. Mao, and Y. Liu, “Big data: A survey,” Mobile
+Networks and Applications, vol. 19, no. 2, pp. 171–209, 2014.
+[48] R. Chen, J. Shi, Y. Chen, B. Zang, H. Guan, and H. Chen, “Pow-
+erlyra: Differentiated graph computati
+
+SEMANTIC SEARCH + CROSSENCODER — TOP 5
+
+1. Page 1 | Reranker score: -0.5760
+print for the future developments of this area. We ﬁrst divide these
+LML methods according to the ways of improving the scalability: 1) model simpliﬁcation on computational complexities, 2) optimization
+approximation on computational efﬁciency, and 3) computation parallelism on computational capabilities. Then we categorize the
+methods in each perspective according to their targeted scenarios and introduce representative methods in line with intrinsic strategies.
+Lastly, we analyze their limitations and discuss potential directions as well as open issues that are promising to address in the future.
+Index Terms—large-scale machine learning, efﬁcient machine learning, big data analysis, efﬁcie
+
+2. Page 14 | Reranker score: -8.7926
+onsequence, any localized enhancement can be achieved by
+contributors, improving the overall efﬁciency. In addition, to
+construct a vibrant and lively community, it is necessary to
+provide easy-to-use interfaces with different programming
+languages to beneﬁt more researchers [145], as well as the
+simple postprocessing for productization.
+4.2 Open Issues
+4.2.1 Tighter Bounds of Complexities
+Various complexities during the procedure of data analysis
+can be used to evaluate required computational resources in
+real-world tasks. Below we discuss some important ones.
+Bounds of computational complexities. The computational
+complexity determines the numbers of computing devices
+and the spaces of mem
+
+3. Page 12 | Reranker score: -9.6143
+nication more efﬁcient.
+However, different abstractions show their characteristics
+in speciﬁc tasks. For example, for PageRank, Hadoop and
+Spark took 198 and 97 seconds for each iteration, while Pow-
+erGraph only used 3.6 seconds and was signiﬁcantly faster
+[84]. Based on the differentiated partition for low-degree
+and high-degree vertices, PowerLyra further outperformed
+PowerGraph with a speedup ranging from 1.4× to 2×. For
+matrix factorization, Petuum was faster than Spark and
+GraphLab [209]. Besides, when the number of workers was
+not a power of two, DimBoost could outperform XGBoost
+and LightGBM signiﬁcantly by merging parameters with
+data sparsity [104]. Based on ring-allreduce, Horovod
+
+4. Page 17 | Reranker score: -10.3234
+ACCEPTED BY IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING 17
+[60] I. Daubechies, M. Defrise, and C. De Mol, “An iterative thresh-
+olding algorithm for linear inverse problems with a sparsity con-
+straint,” Communications on Pure and Applied Mathematics , vol. 57,
+no. 11, pp. 1413–1457, 2004.
+[61] Y. Dauphin, H. de Vries, and Y. Bengio, “Equilibrated adaptive
+learning rates for non-convex optimization,” in Proceedings of
+NeurIPS. IEEE, 2015, pp. 1504–1512.
+[62] J. Dean, G. Corrado, R. Monga, K. Chen, M. Devin, M. Mao, A. Se-
+nior, P . Tucker, K. Yang, Q. V . Leet al., “Large scale distributed
+deep networks,” in Proceedings of NeurIPS, 2012, pp. 1223–1231.
+[63] J. Dean and S. Ghemawat, “
+
+5. Page 19 | Reranker score: -10.3997
+V . Vasilakos, “Big data
+analytics: a survey,” Journal of Big data, vol. 2, no. 1, p. 21, 2015.
+[194] I. W. Tsang, A. Kocsor, and J. T. Kwok, “Simpler core vector
+machines with enclosing balls,” in Proceedings of ICML, 2007, pp.
+911–918.
+[195] V . K. Vavilapalli, A. C. Murthy, C. Douglas, S. Agarwal, M. Konar,
+R. Evans, T. Graves, J. Lowe, H. Shah, S. Seth et al. , “Apache
+hadoop yarn: yet another resource negotiator,” in Proceedings of
+SOCC, 2013, p. 5.
+[196] J. Von Neumann, The computer and the brain . Yale University
+Press, 2012.
+[197] J. Wang, J. Wang, G. Zeng, Z. Tu, R. Gan, and S. Li, “Scalable
+k-nn graph construction for visual descriptors,” in Proceedings of
+CVPR, 2012, pp. 1106–1113
+
+======================================================================
+Question 9: What future research directions are identified?
+
+SEMANTIC SEARCH — TOP 5
+
+1. Page 1 | Cosine similarity: 0.2669
+e the methods in
+each perspective into ﬁner categories according to targeted
+scenarios. We analyze their motivations and intrinsic strate-
+gies for accelerating the machine learning process. We then
+introduce the characteristics of representative achievements.
+In addition, we review the hybrid methods that jointly
+improve multiple perspectives for synergy effects.
+Thirdly, we analyze the limitations of the LML methods
+in each perspective and present the potential directions
+arXiv:2008.03911v1  [cs.LG]  10 Aug 2020
+
+2. Page 12 | Cosine similarity: 0.2509
+artial enhancement enables the overall improvement.
+Motivation. In general, we can enhance machine learning
+efﬁciency by jointly using multiple strategies directly [40],
+[71], [88]. The most typical work is deep learning, which
+has been undergoing unprecedented development over the
+past decades [47], [54], [123]. The key reasons that facilitate
+
+3. Page 20 | Cosine similarity: 0.2228
+). His current research interest focuses on
+machine learning and data mining.
+Xiangnan He is currently a professor with the
+University of Science and Technology of China
+(USTC). He received his Ph.D. in Computer
+Science from National University of Singapore
+(NUS) in 2016, and did postdoctoral research
+in NUS until 2018. His research interests span
+information retrieval, data mining, and multi-
+media analytics. He has over 50 publications
+appeared in several top conferences such as
+SIGIR, WWW, and MM, and journals including
+TKDE, TOIS, and TMM. His work on recom-
+mender systems has received the Best Paper Award Honourable Men-
+tion in WWW 2018 and ACM SIGIR 2016. Moreover, he has served
+as th
+
+4. Page 1 | Cosine similarity: 0.2165
+one perspective of LML and
+overlook the complementarity. It limits their values for un-
+• Meng Wang, Weijie Fu, Shijie Hao and Xindong Wu are with the
+Key Laboratory of Knowledge Engineering with Big Data (Hefei Uni-
+versity of Technology), Ministry of Education, and the School of Com-
+puter Science and Information Engineering, Hefei University of Tech-
+nology, Hefei, Anhui, 230601, China. E-mail: {eric.mengwang, fwj.edu,
+hfut.hsj}@gmail.com and xwu@hfut.edu.cn.
+• Xiangnan He is with the University of Science and Technology of China,
+Hefei, Anhui, 230031, China. E-mail: xiangnanhe@gmail.com.
+derstanding this area and promoting future developments.
+For example, [12] focuses on predictive mode
+
+5. Page 13 | Cosine similarity: 0.2139
+ACCEPTED BY IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING 13
+TABLE 4
+A brief lookup table for LML methods based on Hybrid Collaboration.
+Categories Strategies Representative Methods
+Gradient Compression quantize component values [14], [105], [176], [203], [226], remove redundancy gradients [130].Delay limited delay with stale synchronous [7], [101], [121], [166], [234], [236], inﬁnite delay [240].
+its rapid development are detailed as follows. Firstly, deep
+learning methods introduce prior knowledge such as ﬁlter
+decomposition to simplify predictive models with fewer
+parameters [216]. Secondly, owing to its mini-batch-based
+optimization, various advanced MGD algorithms can be
+employed 
+
+SEMANTIC SEARCH + CROSSENCODER — TOP 5
+
+1. Page 1 | Reranker score: -3.9250
+print for the future developments of this area. We ﬁrst divide these
+LML methods according to the ways of improving the scalability: 1) model simpliﬁcation on computational complexities, 2) optimization
+approximation on computational efﬁciency, and 3) computation parallelism on computational capabilities. Then we categorize the
+methods in each perspective according to their targeted scenarios and introduce representative methods in line with intrinsic strategies.
+Lastly, we analyze their limitations and discuss potential directions as well as open issues that are promising to address in the future.
+Index Terms—large-scale machine learning, efﬁcient machine learning, big data analysis, efﬁcie
+
+2. Page 1 | Reranker score: -7.5488
+e the methods in
+each perspective into ﬁner categories according to targeted
+scenarios. We analyze their motivations and intrinsic strate-
+gies for accelerating the machine learning process. We then
+introduce the characteristics of representative achievements.
+In addition, we review the hybrid methods that jointly
+improve multiple perspectives for synergy effects.
+Thirdly, we analyze the limitations of the LML methods
+in each perspective and present the potential directions
+arXiv:2008.03911v1  [cs.LG]  10 Aug 2020
+
+3. Page 1 | Reranker score: -9.7359
+one perspective of LML and
+overlook the complementarity. It limits their values for un-
+• Meng Wang, Weijie Fu, Shijie Hao and Xindong Wu are with the
+Key Laboratory of Knowledge Engineering with Big Data (Hefei Uni-
+versity of Technology), Ministry of Education, and the School of Com-
+puter Science and Information Engineering, Hefei University of Tech-
+nology, Hefei, Anhui, 230601, China. E-mail: {eric.mengwang, fwj.edu,
+hfut.hsj}@gmail.com and xwu@hfut.edu.cn.
+• Xiangnan He is with the University of Science and Technology of China,
+Hefei, Anhui, 230031, China. E-mail: xiangnanhe@gmail.com.
+derstanding this area and promoting future developments.
+For example, [12] focuses on predictive mode
+
+4. Page 15 | Reranker score: -10.3649
+These trans-
+formations can be as simple as ﬂipping or rotating an image,
+or as complex as applying generative adversarial learning.
+Recently, BigGAN augments image datasets successfully by
+synthesizing high ﬁdelity natural instances [37].
+4.2.3 Moderate Specialization of Hardware
+Over the past years, the design of computer architectures fo-
+cuses on computation over communication. However, with
+the progress of semiconductor, we observed a new reality
+that data communication across processors becomes more
+expensive than the computation. Besides, the ﬂexibility of
+general-purpose computing devices also makes the compu-
+tation energy-inefﬁcient in many emerging tasks. Although
+some special-pur
+
+5. Page 1 | Reranker score: -10.4214
+orithms, and processing systems
+based on their demands and resources. Besides, we offer
+researchers guidance to develop the next generation of LML
+more effectively with the insights of current strategies. We
+summarize the contributions as follows.
+Firstly, we present a comprehensive overview of LML ac-
+cording to three computational perspectives. Speciﬁcally, it
+consists of: 1) model simpliﬁcation, which reduces computa-
+tional complexities by simplifying predictive models; 2) op-
+timization approximation, which enhances computational
+efﬁciency by designing better optimization algorithms; and
+3) computation parallelism, which improves computational
+capabilities by scheduling multiple computi
+
+======================================================================
+Question 10: What conclusions does the paper present?
+
+SEMANTIC SEARCH — TOP 5
+
+1. Page 2 | Cosine similarity: 0.1854
+) be the optimal
+function that may not belong to the function family F, and
+f∗F =argminf∈FQ(f ) be the optimal solution inF. Suppose
+fn=argminf∈FQ(f )n is the optimal solution that minimizes
+the empirical riskQ(f )n, and ˜fn refers to its approximation
+obtained by iterative optimization.
+LetT (F,n,ρ ) be the computational time for an expected
+tolerance ρ with Q( ˜fn)n−Q(fn)n<ρ. Based on the above
+deﬁnitions, the excess error E obtained within an allotted
+time costTmax can be decomposed into three terms [32]:
+argminF,n,ρEapp +Eest +Eopt, s.t.T (F,n,ρ )≤Tmax (1)
+whereEapp=E[Q(f∗F )−Q(f∗)] denotes the approximation
+error, measuring how closely the functions in F can ap-
+proximate the optimal so
+
+2. Page 20 | Cosine similarity: 0.1717
+for journals including TKDE,
+TOIS, TMM, TNNLS etc.
+Shijie Hao is an associate professor at the Hefei
+University of Technology (HFUT), China. He re-
+ceived his B.E., M.S. and Ph.D. Degree in the
+School of Computer Science and Information
+Engineering from HFUT. His current research
+interests include machine learning and image
+processing.
+Xindong Wu is Y angtze River Scholar in the
+School of Computer Science and Information
+Engineering at the Hefei University of Technol-
+ogy (HFUT), China, and a Fellow of the IEEE.
+He received his Bachelor’s and Master’s degrees
+in Computer Science from the Hefei University of
+Technology, China, and his Ph.D. degree in Artiﬁ-
+cial Intelligence from the Universi
+
+3. Page 9 | Cosine similarity: 0.1707
+[43].
+Meanwhile, a signiﬁcant part of the above LML methods
+focuses on handling convex problems, while only a few
+methods can address nonconvex problems. Besides, most
+
+4. Page 7 | Cosine similarity: 0.1697
+equently
+occurring dimensions and larger rates for the ones asso-
+ciated with infrequent dimensions [69]. Besides, Adadelta
+
+5. Page 1 | Cosine similarity: 0.1694
+e the methods in
+each perspective into ﬁner categories according to targeted
+scenarios. We analyze their motivations and intrinsic strate-
+gies for accelerating the machine learning process. We then
+introduce the characteristics of representative achievements.
+In addition, we review the hybrid methods that jointly
+improve multiple perspectives for synergy effects.
+Thirdly, we analyze the limitations of the LML methods
+in each perspective and present the potential directions
+arXiv:2008.03911v1  [cs.LG]  10 Aug 2020
+
+SEMANTIC SEARCH + CROSSENCODER — TOP 5
+
+1. Page 2 | Reranker score: -2.7279
+ACCEPTED BY IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING 2
+based on their extensions. Besides, we discuss some open
+issues in related areas for the future development of LML.
+The paper is organized as follows. We ﬁrst present a
+general framework of machine learning in Sec.2, followed
+by a high-level discussion on its effectiveness and efﬁciency.
+In Sec.3, we comprehensively review state-of-the-art LML
+methods and provide in-depth insights into their beneﬁts
+and limitations. Lastly, we discuss the future directions to
+address the limitations and other promising open issues in
+Sec.4, before concluding the paper in Sec.5.
+2 F ROM EFFECTIVENESS TO EFFICIENCY
+In this section, we present th
+
+2. Page 9 | Reranker score: -9.4663
+log-likelihood
+[202]. Besides, it discards the M-H test and accepts all the
+generated samples, since its discretization error disappears
+when ϵt→0. To reduce the number of iterations, SGFS
+prefers samples from approximated Gaussian distributions
+for large step sizes and switches to samples from the non-
+Gaussian approximation of posterior distributions for small
+step sizes [10]. Meanwhile, SGHMC introduces a second-
+order Langevin dynamics with a friction term to improve
+the exploration of distant space [51]. In addition, SGRLD
+extends SGLD for models on probability simplices by us-
+ing Riemannian geometry of parameter spaces [158], and
+SGRHMC further takes advantages of both the momentum
+of
+
+3. Page 2 | Reranker score: -9.8353
+izing the empirical risk instead of the expected
+risk;Eopt=E[Q( ˜fn)−Q(fn)] indicates the optimization error,
+which measures the impact of the approximate optimization
+on the generalization performance.
+Efﬁciency from three perspectives. Based on a low degree
+of reduction of the above decomposition, we show the three
+perspectives for improving machine learning efﬁciency.
+Firstly, we focus on the effect ofEapp, which is predeﬁned
+by the function family F of predictive models. By tuning
+the size of F, we can make a trade-off between Eapp and
+the computational complexity. Secondly, we consider the
+inﬂuence ofEest. According to the probably approximately
+correct theory, the required number of in
+
+4. Page 1 | Reranker score: -9.9841
+e the methods in
+each perspective into ﬁner categories according to targeted
+scenarios. We analyze their motivations and intrinsic strate-
+gies for accelerating the machine learning process. We then
+introduce the characteristics of representative achievements.
+In addition, we review the hybrid methods that jointly
+improve multiple perspectives for synergy effects.
+Thirdly, we analyze the limitations of the LML methods
+in each perspective and present the potential directions
+arXiv:2008.03911v1  [cs.LG]  10 Aug 2020
+
+5. Page 20 | Reranker score: -10.1529
+). His current research interest focuses on
+machine learning and data mining.
+Xiangnan He is currently a professor with the
+University of Science and Technology of China
+(USTC). He received his Ph.D. in Computer
+Science from National University of Singapore
+(NUS) in 2016, and did postdoctoral research
+in NUS until 2018. His research interests span
+information retrieval, data mining, and multi-
+media analytics. He has over 50 publications
+appeared in several top conferences such as
+SIGIR, WWW, and MM, and journals including
+TKDE, TOIS, and TMM. His work on recom-
+mender systems has received the Best Paper Award Honourable Men-
+tion in WWW 2018 and ACM SIGIR 2016. Moreover, he has served
+as th
