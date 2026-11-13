@@ -88,6 +88,18 @@ streamlit run app.py
 
 Streamlit will provide a local URL in the terminal. Open it in your browser, upload a text-based PDF, enter a question, and select **Generate Answer**.
 
+## Application screenshots
+
+The following screenshots show the ResearchPilot application and its main workflow.
+
+![ResearchPilot screenshot 1](first.png)
+
+![ResearchPilot screenshot 2](second.png)
+
+![ResearchPilot screenshot 3](third.png)
+
+![ResearchPilot screenshot 4](fourth.png)
+
 ## Project files
 
 | File | Purpose |
